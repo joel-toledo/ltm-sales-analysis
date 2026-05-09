@@ -34,9 +34,9 @@ Sales analysis of LTM, an Argentine mate products company.
 
 ## Dashboard Preview
 
-![Ventas](ventas_preview.png)
-![Compradores](compradores_preview.png)
-![Productos](productos_preview.png)
+![Ventas](ltm-ventas.png)
+![Compradores](ltm-compradores.png)
+![Productos](ltm-productos.png)
 
 ---
 
